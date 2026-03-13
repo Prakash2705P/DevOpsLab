@@ -1,1 +1,2 @@
 "This is update file" 
+"Second line added" 
